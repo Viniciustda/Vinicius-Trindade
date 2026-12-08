@@ -289,6 +289,30 @@ export const content: Record<Locale, PageContent> = {
 				title: 'Projetos',
 				items: [
 					{
+						title: 'Bora',
+						description:
+							'Planejador com IA para quem sabe o que precisa fazer, mas trava na hora de começar. Desenvolvido em equipe de quatro pessoas no Hack Brasil 2026, na trilha Saúde e bem-estar. A pessoa descreve o objetivo em texto livre, a IA sugere as etapas e um motor de agendamento determinístico encaixa cada etapa nos horários livres, com limite diário de foco e replanejamento automático a cada registro. Na hora de começar, uma rampa de ativação propõe degraus curtos, do aquecimento ao foco. Monorepo em arquitetura hexagonal com API NestJS, web em Next.js e app Flutter para Android e iOS.',
+						tags: ['NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'Next.js', 'Flutter', 'LLM', 'Turborepo'],
+						links: [{ label: 'GitHub', href: 'https://github.com/hackbrasil-2026-bora/OiTenta' }],
+					},
+					{
+						title: 'Bellezza',
+						description:
+							'Sistema de estoque e vendas para a Bellezza Semi Joias, negócio de semijoias da minha mãe. Cada peça comprada recebe um código sequencial com etiqueta QR, e cada venda é registrada lendo ou digitando os códigos. A dona empresta peças a revendedoras, que entram por convite e marcam as próprias vendas, e o acerto calcula a comissão e o saldo a receber. Inclui catálogo público por link, com pedido enviado pelo WhatsApp. PWA que instala no celular, funciona offline e sincroniza com o Firebase.',
+						tags: ['Preact', 'Vite', 'PWA', 'Firebase', 'Firestore', 'QR Code', 'GitHub Pages'],
+						links: [
+							{ label: 'App', href: 'https://viniciustda.github.io/Bellezza/' },
+							{ label: 'GitHub', href: 'https://github.com/Viniciustda/Bellezza' },
+						],
+					},
+					{
+						title: 'Site imobiliário',
+						description:
+							'Site para o meu pai, corretor de imóveis. O visitante filtra os imóveis por preço, região, tipo e características, abre cada anúncio com a galeria de fotos e fala com o corretor pelo WhatsApp com uma mensagem pronta. Um painel administrativo privado permite criar, editar, destacar, marcar como vendido e apagar anúncios. Feito em HTML, CSS e JavaScript puros, sem etapa de build, com dados no Firestore, login pelo Firebase Auth e fotos no Cloudinary.',
+						tags: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Firestore', 'Cloudinary', 'GitHub Pages'],
+						links: [{ label: 'GitHub', href: 'https://github.com/Viniciustda/Imobiliaria' }],
+					},
+					{
 						title: 'Caixinha',
 						description:
 							'Aplicativo para divisão de despesas em grupo, desenvolvido em dupla. Em desenvolvimento; link ainda não disponível. Arquitetura por componentes: Front-Caixinha (SPA React/Vite, UI/UX e consumo de API), Api-Caixinha (NestJS + TypeScript, Prisma + PostgreSQL, autenticação/autorização e regras de negócio) e Mobile-Caixinha (React Native, UI e consumo da mesma API). Login via Google.',
@@ -438,6 +462,22 @@ export const content: Record<Locale, PageContent> = {
 				id: 'conquistas',
 				title: 'Conquistas',
 				groups: [
+					{
+						title: 'Competições',
+						items: [
+							{
+								title: '3º lugar no FIRST CTF Replay',
+								detail: 'DCC Cyber Security Day — UFMG — 2026',
+								fullText:
+									'Primeiro CTF de que participei. A equipe Aldri Overflow ficou em 3º lugar com 5.290 pontos. Competição organizada pelo CERT.br, pelo NIC.br e pelo FIRST, sediada pelo CCSC do DCC/UFMG em 27 de novembro de 2026. O prêmio foi uma moeda do FIRST.',
+								images: [
+									{ src: 'Conquistas/ctf_premiacao.jpeg', alt: 'Premiação da equipe Aldri Overflow no FIRST CTF Replay' },
+									{ src: 'Conquistas/ctf_moeda_1.jpeg', alt: 'Moeda do FIRST recebida como prêmio, frente' },
+									{ src: 'Conquistas/ctf_moeda_2.jpeg', alt: 'Moeda do FIRST recebida como prêmio, verso' },
+								],
+							},
+						],
+					},
 					{
 						title: 'Exército Brasileiro',
 						items: [
@@ -636,6 +676,30 @@ export const content: Record<Locale, PageContent> = {
 				title: 'Projects',
 				items: [
 					{
+						title: 'Bora',
+						description:
+							'AI planner for people who know what they need to do but get stuck when it is time to start. Built by a team of four at Hack Brasil 2026, in the Health and well-being track. The user describes a goal in free text, the AI suggests the steps, and a deterministic scheduling engine fits each step into the free time slots, with a daily focus limit and automatic replanning after each check-in. When it is time to start, an activation ramp offers short steps, from a warm-up to real focus. Monorepo with a hexagonal architecture, a NestJS API, a Next.js web app and a Flutter app for Android and iOS.',
+						tags: ['NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'Next.js', 'Flutter', 'LLM', 'Turborepo'],
+						links: [{ label: 'GitHub', href: 'https://github.com/hackbrasil-2026-bora/OiTenta' }],
+					},
+					{
+						title: 'Bellezza',
+						description:
+							'Stock and sales system for Bellezza Semi Joias, my mother’s semi-jewelry business. Each purchased piece gets a sequential code with a QR sticker, and each sale is registered by scanning or typing the codes. The owner lends pieces to resellers, who join by invite and mark their own sales, and the settlement works out the commission and the balance due. Includes a public catalog shared by link, with orders sent on WhatsApp. PWA that installs on the phone, works offline and syncs with Firebase.',
+						tags: ['Preact', 'Vite', 'PWA', 'Firebase', 'Firestore', 'QR Code', 'GitHub Pages'],
+						links: [
+							{ label: 'App', href: 'https://viniciustda.github.io/Bellezza/' },
+							{ label: 'GitHub', href: 'https://github.com/Viniciustda/Bellezza' },
+						],
+					},
+					{
+						title: 'Real estate website',
+						description:
+							'Website for my father, a real estate broker. Visitors filter the listings by price, region, type and features, open each listing with its photo gallery and contact the broker on WhatsApp with a ready message. A private admin panel lets the broker create, edit, highlight, mark as sold and delete listings. Built with plain HTML, CSS and JavaScript, with no build step, with data in Firestore, sign-in through Firebase Auth and photos on Cloudinary.',
+						tags: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Firestore', 'Cloudinary', 'GitHub Pages'],
+						links: [{ label: 'GitHub', href: 'https://github.com/Viniciustda/Imobiliaria' }],
+					},
+					{
 						title: 'Caixinha',
 						description:
 							'Group expense-splitting app developed with a partner. In progress; link not available yet. Component-based setup: Front-Caixinha (React/Vite SPA, UI/UX and API consumption), Api-Caixinha (NestJS + TypeScript, Prisma + PostgreSQL, authentication/authorization and business rules), and Mobile-Caixinha (React Native, mobile UI and consumption of the same API). Google login.',
@@ -779,6 +843,21 @@ export const content: Record<Locale, PageContent> = {
 				id: 'achievements',
 				title: 'Achievements',
 				groups: [
+					{
+						title: 'Competitions',
+						items: [
+							{
+								title: '3rd place at the FIRST CTF Replay',
+								detail: 'DCC Cyber Security Day — UFMG — 2026',
+								fullText:
+									'My first CTF. Team Aldri Overflow took 3rd place with 5,290 points. The competition was organized by CERT.br, NIC.br and FIRST and hosted by CCSC at DCC/UFMG on November 27, 2026. The prize was a FIRST challenge coin.',
+								images: [
+									{ src: 'Conquistas/ctf_premiacao.jpeg', alt: 'Award ceremony of team Aldri Overflow at the FIRST CTF Replay' },
+									{ src: 'Conquistas/ctf_moeda_1.jpeg', alt: 'FIRST challenge coin received as a prize, front' },
+									{ src: 'Conquistas/ctf_moeda_2.jpeg', alt: 'FIRST challenge coin received as a prize, back' },
+								],
+							}],
+					},
 					{
 						title: 'Brazilian Army',
 						items: [
@@ -977,6 +1056,30 @@ export const content: Record<Locale, PageContent> = {
 				title: 'Projets',
 				items: [
 					{
+						title: 'Bora',
+						description:
+							'Planificateur avec IA pour les personnes qui savent ce qu’elles doivent faire, mais bloquent au moment de commencer. Développé en équipe de quatre personnes au Hack Brasil 2026, dans le parcours Santé et bien-être. L’utilisateur décrit son objectif en texte libre, l’IA propose les étapes et un moteur de planification déterministe place chaque étape dans les créneaux libres, avec une limite quotidienne de concentration et une replanification automatique à chaque bilan. Au moment de commencer, une rampe d’activation propose de courtes marches, de l’échauffement à la vraie concentration. Monorepo en architecture hexagonale avec une API NestJS, une application web Next.js et une application Flutter pour Android et iOS.',
+						tags: ['NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'Next.js', 'Flutter', 'LLM', 'Turborepo'],
+						links: [{ label: 'GitHub', href: 'https://github.com/hackbrasil-2026-bora/OiTenta' }],
+					},
+					{
+						title: 'Bellezza',
+						description:
+							'Système de stock et de ventes pour Bellezza Semi Joias, l’entreprise de bijoux plaqués de ma mère. Chaque pièce achetée reçoit un code séquentiel avec une étiquette QR, et chaque vente est enregistrée en lisant ou en tapant les codes. La propriétaire prête des pièces à des revendeuses, qui rejoignent l’application sur invitation et marquent leurs propres ventes, et le règlement calcule la commission et le solde à recevoir. Comprend un catalogue public partagé par lien, avec la commande envoyée sur WhatsApp. PWA qui s’installe sur le téléphone, fonctionne hors ligne et se synchronise avec Firebase.',
+						tags: ['Preact', 'Vite', 'PWA', 'Firebase', 'Firestore', 'QR Code', 'GitHub Pages'],
+						links: [
+							{ label: 'App', href: 'https://viniciustda.github.io/Bellezza/' },
+							{ label: 'GitHub', href: 'https://github.com/Viniciustda/Bellezza' },
+						],
+					},
+					{
+						title: 'Site immobilier',
+						description:
+							'Site pour mon père, agent immobilier. Le visiteur filtre les biens par prix, région, type et caractéristiques, ouvre chaque annonce avec sa galerie de photos et contacte l’agent sur WhatsApp avec un message prêt. Un panneau d’administration privé permet de créer, modifier, mettre en avant, marquer comme vendue et supprimer les annonces. Réalisé en HTML, CSS et JavaScript purs, sans étape de build, avec les données dans Firestore, la connexion par Firebase Auth et les photos sur Cloudinary.',
+						tags: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Firestore', 'Cloudinary', 'GitHub Pages'],
+						links: [{ label: 'GitHub', href: 'https://github.com/Viniciustda/Imobiliaria' }],
+					},
+					{
 						title: 'Caixinha',
 						description:
 							'Application de partage des dépenses de groupe, développée en binôme. En cours de développement ; lien pas encore disponible. Architecture par composants : Front-Caixinha (SPA React/Vite, UI/UX et consommation de l’API), Api-Caixinha (NestJS + TypeScript, Prisma + PostgreSQL, authentification/autorisation et règles métier) et Mobile-Caixinha (React Native, interface mobile et consommation de la même API). Connexion avec Google.',
@@ -1120,6 +1223,21 @@ export const content: Record<Locale, PageContent> = {
 				id: 'distinctions',
 				title: 'Distinctions',
 				groups: [
+					{
+						title: 'Compétitions',
+						items: [
+							{
+								title: '3e place au FIRST CTF Replay',
+								detail: 'DCC Cyber Security Day — UFMG — 2026',
+								fullText:
+									'Mon premier CTF. L’équipe Aldri Overflow a terminé 3e avec 5 290 points. La compétition a été organisée par le CERT.br, le NIC.br et le FIRST et accueillie par le CCSC du DCC/UFMG le 27 novembre 2026. Le prix était une pièce du FIRST.',
+								images: [
+									{ src: 'Conquistas/ctf_premiacao.jpeg', alt: 'Remise du prix à l’équipe Aldri Overflow au FIRST CTF Replay' },
+									{ src: 'Conquistas/ctf_moeda_1.jpeg', alt: 'Pièce du FIRST reçue comme prix, recto' },
+									{ src: 'Conquistas/ctf_moeda_2.jpeg', alt: 'Pièce du FIRST reçue comme prix, verso' },
+								],
+							}],
+					},
 					{
 						title: 'Armée brésilienne',
 						items: [

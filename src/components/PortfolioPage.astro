@@ -531,6 +531,7 @@ const isExternal = (href: string) => href.startsWith('http');
 														data-tilt
 														data-lightbox={lightboxOf(gallery)}
 														data-lightbox-title={a.title}
+														data-lightbox-text={a.fullText}
 													>
 														<span class="relative size-16 shrink-0 overflow-hidden rounded-lg bg-zinc-100 dark:bg-zinc-800">
 															<img src={cover.thumb} alt="" loading="lazy" class="size-full object-cover transition-transform duration-300 group-hover:scale-110" />
@@ -553,7 +554,7 @@ const isExternal = (href: string) => href.startsWith('http');
 														</span>
 													</div>
 												)}
-												{a.fullText && (
+												{a.fullText && !cover && (
 													<details class="mt-2 px-1">
 														<summary class="link-underline w-fit cursor-pointer list-none text-xs font-semibold text-indigo-600 hover:text-indigo-500 dark:text-indigo-400 dark:hover:text-indigo-300">{ui.read} ▸</summary>
 														<p class="mt-2 whitespace-pre-line text-xs leading-relaxed text-zinc-600 dark:text-zinc-400">{a.fullText}</p>
@@ -629,6 +630,7 @@ const isExternal = (href: string) => href.startsWith('http');
 					<Icon name="chevron-right" class="size-4" />
 				</button>
 			</div>
+			<p class="mt-4 max-h-[25vh] overflow-y-auto overscroll-contain whitespace-pre-line text-sm leading-relaxed text-zinc-600 dark:text-zinc-400" data-lightbox-text hidden></p>
 		</div>
 	</dialog>
 

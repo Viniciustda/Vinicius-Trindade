@@ -1,5 +1,6 @@
 // ── Lightbox (certificates and achievements) ───────────
 // A link marked data-lightbox='[{"src","alt"}, …]' opens its images in the shared <dialog>.
+// An optional data-lightbox-text is shown below the images.
 // Without JS the link simply opens the first image.
 
 import { focusQuietly } from './scroll-freeze';
@@ -11,6 +12,7 @@ const image = dialog?.querySelector<HTMLImageElement>('[data-lightbox-image]');
 
 if (dialog && image) {
 	const title = dialog.querySelector<HTMLElement>('[data-lightbox-title]');
+	const text = dialog.querySelector<HTMLElement>('[data-lightbox-text]');
 	const counter = dialog.querySelector<HTMLElement>('[data-lightbox-counter]');
 	const gallery = dialog.querySelectorAll<HTMLElement>('[data-lightbox-gallery]');
 	let images: LightboxImage[] = [];
@@ -20,8 +22,10 @@ if (dialog && image) {
 	// While the lightbox is open the page behind must not scroll. The wheel has to be caught on
 	// the window: over the backdrop there is no element box for the browser to attach a blocking
 	// wheel handler to. (ctrl+wheel is the browser's zoom gesture and is left alone.)
+	// The text below the images keeps its own scroll.
 	const blockWheel = (e: WheelEvent) => {
-		if (!e.ctrlKey) e.preventDefault();
+		const inText = text && e.target instanceof Node && text.contains(e.target);
+		if (!e.ctrlKey && !inText) e.preventDefault();
 	};
 
 	const show = (next: number) => {
@@ -45,6 +49,13 @@ if (dialog && image) {
 		e.preventDefault();
 		opener = trigger;
 		if (title) title.textContent = trigger.dataset.lightboxTitle ?? '';
+		if (text) {
+			text.textContent = trigger.dataset.lightboxText ?? '';
+			text.hidden = !text.textContent;
+			text.scrollTop = 0;
+			// smaller images leave room for the text
+			image.style.maxHeight = text.hidden ? '' : '55vh';
+		}
 		gallery.forEach((el) => {
 			el.hidden = images.length < 2;
 		});

@@ -296,6 +296,12 @@ export const content: Record<Locale, PageContent> = {
 						links: [{ label: 'GitHub', href: 'https://github.com/hackbrasil-2026-bora/OiTenta' }],
 					},
 					{
+						title: 'Caixinha',
+						description:
+							'Aplicativo para divisão de despesas em grupo, desenvolvido em dupla. Em desenvolvimento; link ainda não disponível. Arquitetura por componentes: Front-Caixinha (SPA React/Vite, UI/UX e consumo de API), Api-Caixinha (NestJS + TypeScript, Prisma + PostgreSQL, autenticação/autorização e regras de negócio) e Mobile-Caixinha (React Native, UI e consumo da mesma API). Login via Google.',
+						tags: ['React', 'Vite', 'React Native', 'NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'OAuth', 'GitHub Actions'],
+					},
+					{
 						title: 'Bellezza',
 						description:
 							'Sistema de estoque e vendas para a Bellezza Semi Joias, negócio de semijoias da minha mãe. Cada peça comprada recebe um código sequencial com etiqueta QR, e cada venda é registrada lendo ou digitando os códigos. A dona empresta peças a revendedoras, que entram por convite e marcam as próprias vendas, e o acerto calcula a comissão e o saldo a receber. Inclui catálogo público por link, com pedido enviado pelo WhatsApp. PWA que instala no celular, funciona offline e sincroniza com o Firebase.',
@@ -311,12 +317,6 @@ export const content: Record<Locale, PageContent> = {
 							'Site para o meu pai, corretor de imóveis. O visitante filtra os imóveis por preço, região, tipo e características, abre cada anúncio com a galeria de fotos e fala com o corretor pelo WhatsApp com uma mensagem pronta. Um painel administrativo privado permite criar, editar, destacar, marcar como vendido e apagar anúncios. Feito em HTML, CSS e JavaScript puros, sem etapa de build, com dados no Firestore, login pelo Firebase Auth e fotos no Cloudinary.',
 						tags: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Firestore', 'Cloudinary', 'GitHub Pages'],
 						links: [{ label: 'GitHub', href: 'https://github.com/Viniciustda/Imobiliaria' }],
-					},
-					{
-						title: 'Caixinha',
-						description:
-							'Aplicativo para divisão de despesas em grupo, desenvolvido em dupla. Em desenvolvimento; link ainda não disponível. Arquitetura por componentes: Front-Caixinha (SPA React/Vite, UI/UX e consumo de API), Api-Caixinha (NestJS + TypeScript, Prisma + PostgreSQL, autenticação/autorização e regras de negócio) e Mobile-Caixinha (React Native, UI e consumo da mesma API). Login via Google.',
-						tags: ['React', 'Vite', 'React Native', 'NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'OAuth', 'GitHub Actions'],
 					},
 					{
 						title: 'Animae',
@@ -469,7 +469,7 @@ export const content: Record<Locale, PageContent> = {
 								title: '3º lugar no FIRST CTF Replay',
 								detail: 'DCC Cyber Security Day — UFMG — 2026',
 								fullText:
-									'Primeiro CTF de que participei. A equipe Aldri Overflow ficou em 3º lugar com 5.290 pontos. Competição organizada pelo CERT.br, pelo NIC.br e pelo FIRST, sediada pelo CCSC do DCC/UFMG em 27 de novembro de 2026. O prêmio foi uma moeda do FIRST.',
+									'Meu primeiro CTF. Fiquei em 3º lugar com a equipe Aldri Overflow, com 5.290 pontos, no FIRST CTF Replay, competição do DCC Cyber Security Day 2026 realizada em 27 de novembro de 2026 na UFMG. O CTF foi organizado pelo CERT.br, pelo NIC.br e pelo FIRST (Forum of Incident Response and Security Teams), com sede no CCSC (Center for Computational Security sCience) do Departamento de Ciência da Computação da UFMG e premiação do Instituto Kunumi. A prova reuniu desafios de cibersegurança que exigiram conhecimento técnico, criatividade, raciocínio e trabalho em equipe. Como prêmio, a equipe recebeu a moeda do FIRST da 38ª conferência anual (FIRSTCON26, Denver).\n\nPódio: 1º the-shrine (8.840 pontos), 2º OverAll (6.740 pontos) e 3º Aldri Overflow (5.290 pontos).\n\nhttps://ccsc.dcc.ufmg.br/ctf/',
 								images: [
 									{ src: 'Conquistas/ctf_premiacao.jpeg', alt: 'Premiação da equipe Aldri Overflow no FIRST CTF Replay' },
 									{ src: 'Conquistas/ctf_moeda_1.jpeg', alt: 'Moeda do FIRST recebida como prêmio, frente' },
@@ -683,6 +683,12 @@ export const content: Record<Locale, PageContent> = {
 						links: [{ label: 'GitHub', href: 'https://github.com/hackbrasil-2026-bora/OiTenta' }],
 					},
 					{
+						title: 'Caixinha',
+						description:
+							'Group expense-splitting app developed with a partner. In progress; link not available yet. Component-based setup: Front-Caixinha (React/Vite SPA, UI/UX and API consumption), Api-Caixinha (NestJS + TypeScript, Prisma + PostgreSQL, authentication/authorization and business rules), and Mobile-Caixinha (React Native, mobile UI and consumption of the same API). Google login.',
+						tags: ['React', 'Vite', 'React Native', 'NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'OAuth', 'GitHub Actions'],
+					},
+					{
 						title: 'Bellezza',
 						description:
 							'Stock and sales system for Bellezza Semi Joias, my mother’s semi-jewelry business. Each purchased piece gets a sequential code with a QR sticker, and each sale is registered by scanning or typing the codes. The owner lends pieces to resellers, who join by invite and mark their own sales, and the settlement works out the commission and the balance due. Includes a public catalog shared by link, with orders sent on WhatsApp. PWA that installs on the phone, works offline and syncs with Firebase.',
@@ -698,12 +704,6 @@ export const content: Record<Locale, PageContent> = {
 							'Website for my father, a real estate broker. Visitors filter the listings by price, region, type and features, open each listing with its photo gallery and contact the broker on WhatsApp with a ready message. A private admin panel lets the broker create, edit, highlight, mark as sold and delete listings. Built with plain HTML, CSS and JavaScript, with no build step, with data in Firestore, sign-in through Firebase Auth and photos on Cloudinary.',
 						tags: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Firestore', 'Cloudinary', 'GitHub Pages'],
 						links: [{ label: 'GitHub', href: 'https://github.com/Viniciustda/Imobiliaria' }],
-					},
-					{
-						title: 'Caixinha',
-						description:
-							'Group expense-splitting app developed with a partner. In progress; link not available yet. Component-based setup: Front-Caixinha (React/Vite SPA, UI/UX and API consumption), Api-Caixinha (NestJS + TypeScript, Prisma + PostgreSQL, authentication/authorization and business rules), and Mobile-Caixinha (React Native, mobile UI and consumption of the same API). Google login.',
-						tags: ['React', 'Vite', 'React Native', 'NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'OAuth', 'GitHub Actions'],
 					},
 					{
 						title: 'Animae',
@@ -850,7 +850,7 @@ export const content: Record<Locale, PageContent> = {
 								title: '3rd place at the FIRST CTF Replay',
 								detail: 'DCC Cyber Security Day — UFMG — 2026',
 								fullText:
-									'My first CTF. Team Aldri Overflow took 3rd place with 5,290 points. The competition was organized by CERT.br, NIC.br and FIRST and hosted by CCSC at DCC/UFMG on November 27, 2026. The prize was a FIRST challenge coin.',
+									'My first CTF. I took 3rd place with team Aldri Overflow, with 5,290 points, at the FIRST CTF Replay, the competition of DCC Cyber Security Day 2026, held on November 27, 2026 at UFMG. The CTF was organized by CERT.br, NIC.br and FIRST (Forum of Incident Response and Security Teams), hosted by CCSC (Center for Computational Security sCience) at the UFMG Computer Science Department, with prizes from Instituto Kunumi. The contest brought cybersecurity challenges that called for technical knowledge, creativity, reasoning and teamwork. As a prize, the team received the FIRST challenge coin of the 38th annual conference (FIRSTCON26, Denver).\n\nPodium: 1st the-shrine (8,840 points), 2nd OverAll (6,740 points) and 3rd Aldri Overflow (5,290 points).\n\nhttps://ccsc.dcc.ufmg.br/ctf/',
 								images: [
 									{ src: 'Conquistas/ctf_premiacao.jpeg', alt: 'Award ceremony of team Aldri Overflow at the FIRST CTF Replay' },
 									{ src: 'Conquistas/ctf_moeda_1.jpeg', alt: 'FIRST challenge coin received as a prize, front' },
@@ -1063,6 +1063,12 @@ export const content: Record<Locale, PageContent> = {
 						links: [{ label: 'GitHub', href: 'https://github.com/hackbrasil-2026-bora/OiTenta' }],
 					},
 					{
+						title: 'Caixinha',
+						description:
+							'Application de partage des dépenses de groupe, développée en binôme. En cours de développement ; lien pas encore disponible. Architecture par composants : Front-Caixinha (SPA React/Vite, UI/UX et consommation de l’API), Api-Caixinha (NestJS + TypeScript, Prisma + PostgreSQL, authentification/autorisation et règles métier) et Mobile-Caixinha (React Native, interface mobile et consommation de la même API). Connexion avec Google.',
+						tags: ['React', 'Vite', 'React Native', 'NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'OAuth', 'GitHub Actions'],
+					},
+					{
 						title: 'Bellezza',
 						description:
 							'Système de stock et de ventes pour Bellezza Semi Joias, l’entreprise de bijoux plaqués de ma mère. Chaque pièce achetée reçoit un code séquentiel avec une étiquette QR, et chaque vente est enregistrée en lisant ou en tapant les codes. La propriétaire prête des pièces à des revendeuses, qui rejoignent l’application sur invitation et marquent leurs propres ventes, et le règlement calcule la commission et le solde à recevoir. Comprend un catalogue public partagé par lien, avec la commande envoyée sur WhatsApp. PWA qui s’installe sur le téléphone, fonctionne hors ligne et se synchronise avec Firebase.',
@@ -1078,12 +1084,6 @@ export const content: Record<Locale, PageContent> = {
 							'Site pour mon père, agent immobilier. Le visiteur filtre les biens par prix, région, type et caractéristiques, ouvre chaque annonce avec sa galerie de photos et contacte l’agent sur WhatsApp avec un message prêt. Un panneau d’administration privé permet de créer, modifier, mettre en avant, marquer comme vendue et supprimer les annonces. Réalisé en HTML, CSS et JavaScript purs, sans étape de build, avec les données dans Firestore, la connexion par Firebase Auth et les photos sur Cloudinary.',
 						tags: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Firestore', 'Cloudinary', 'GitHub Pages'],
 						links: [{ label: 'GitHub', href: 'https://github.com/Viniciustda/Imobiliaria' }],
-					},
-					{
-						title: 'Caixinha',
-						description:
-							'Application de partage des dépenses de groupe, développée en binôme. En cours de développement ; lien pas encore disponible. Architecture par composants : Front-Caixinha (SPA React/Vite, UI/UX et consommation de l’API), Api-Caixinha (NestJS + TypeScript, Prisma + PostgreSQL, authentification/autorisation et règles métier) et Mobile-Caixinha (React Native, interface mobile et consommation de la même API). Connexion avec Google.',
-						tags: ['React', 'Vite', 'React Native', 'NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'OAuth', 'GitHub Actions'],
 					},
 					{
 						title: 'Animae',
@@ -1230,7 +1230,7 @@ export const content: Record<Locale, PageContent> = {
 								title: '3e place au FIRST CTF Replay',
 								detail: 'DCC Cyber Security Day — UFMG — 2026',
 								fullText:
-									'Mon premier CTF. L’équipe Aldri Overflow a terminé 3e avec 5 290 points. La compétition a été organisée par le CERT.br, le NIC.br et le FIRST et accueillie par le CCSC du DCC/UFMG le 27 novembre 2026. Le prix était une pièce du FIRST.',
+									'Mon premier CTF. J’ai terminé 3e avec l’équipe Aldri Overflow, avec 5 290 points, au FIRST CTF Replay, la compétition du DCC Cyber Security Day 2026, tenue le 27 novembre 2026 à l’UFMG. Le CTF a été organisé par le CERT.br, le NIC.br et le FIRST (Forum of Incident Response and Security Teams), accueilli par le CCSC (Center for Computational Security sCience) du Département d’informatique de l’UFMG, avec des prix offerts par l’Instituto Kunumi. L’épreuve proposait des défis de cybersécurité qui demandaient des connaissances techniques, de la créativité, du raisonnement et du travail d’équipe. En prix, l’équipe a reçu la pièce du FIRST de la 38e conférence annuelle (FIRSTCON26, Denver).\n\nPodium : 1er the-shrine (8 840 points), 2e OverAll (6 740 points) et 3e Aldri Overflow (5 290 points).\n\nhttps://ccsc.dcc.ufmg.br/ctf/',
 								images: [
 									{ src: 'Conquistas/ctf_premiacao.jpeg', alt: 'Remise du prix à l’équipe Aldri Overflow au FIRST CTF Replay' },
 									{ src: 'Conquistas/ctf_moeda_1.jpeg', alt: 'Pièce du FIRST reçue comme prix, recto' },

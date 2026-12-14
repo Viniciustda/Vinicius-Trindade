@@ -291,7 +291,7 @@ export const content: Record<Locale, PageContent> = {
 					{
 						title: 'Bora',
 						description:
-							'Planejador com IA para quem sabe o que precisa fazer, mas trava na hora de começar. Desenvolvido em equipe de quatro pessoas no Hack Brasil 2026, na trilha Saúde e bem-estar. A pessoa descreve o objetivo em texto livre, a IA sugere as etapas e um motor de agendamento determinístico encaixa cada etapa nos horários livres, com limite diário de foco e replanejamento automático a cada registro. Na hora de começar, uma rampa de ativação propõe degraus curtos, do aquecimento ao foco. Monorepo em arquitetura hexagonal com API NestJS, web em Next.js e app Flutter para Android e iOS.',
+							'Solução de organização e produtividade, com uma IA que ajuda a planejar as tarefas e a retomar o foco nos momentos de distração, para quem sabe o que precisa fazer, mas trava na hora de começar. Desenvolvido em equipe de quatro pessoas no Hack Brasil 2026, na trilha Saúde e bem-estar. A pessoa descreve o objetivo em texto livre, a IA sugere as etapas e um motor de agendamento determinístico encaixa cada etapa nos horários livres, com limite diário de foco e replanejamento automático a cada registro. Na hora de começar, uma rampa de ativação propõe degraus curtos, do aquecimento ao foco. Monorepo em arquitetura hexagonal com API NestJS, web em Next.js e app Flutter para Android e iOS.',
 						tags: ['NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'Next.js', 'Flutter', 'LLM', 'Turborepo'],
 						links: [{ label: 'GitHub', href: 'https://github.com/hackbrasil-2026-bora/OiTenta' }],
 					},
@@ -465,6 +465,17 @@ export const content: Record<Locale, PageContent> = {
 					{
 						title: 'Competições',
 						items: [
+							{
+								title: 'Finalista do HackBrasil 2026',
+								detail: 'Hackathon nacional — FMUSP, São Paulo — 2026',
+								fullText:
+									'Fui finalista do HackBrasil 2026, hackathon nacional em duas fases: um mês online, aberto ao Brasil inteiro, e uma final presencial em 12 de dezembro de 2026 na Faculdade de Medicina da USP (FMUSP), em São Paulo. A edição teve 2.019 inscritos dos 26 estados e do Distrito Federal, mais de 800 equipes, sete trilhas de impacto e mais de R$ 2 milhões em prêmios, e 66 equipes chegaram à final. O evento foi apresentado pela Firecrawl e pela Cognition. Com Arthur Augusto, Arthur Setragni e Guilherme Guerra, desenvolvi o Bora, uma solução para melhorar a organização e a produtividade, com uma IA que ajuda a planejar as tarefas e a retomar o foco nos momentos de distração, na trilha Saúde e bem-estar. Nossa equipe ficou em 11º lugar.',
+								images: [
+									{ src: 'Conquistas/hackbrasil_final.jpeg', alt: 'Crachá de hacker na Grande Final do HackBrasil 2026, na FMUSP' },
+									{ src: 'Conquistas/hackbrasil_codando.jpeg', alt: 'Vinicius Trindade programando durante o HackBrasil 2026' },
+									{ src: 'Conquistas/hackbrasil_equipe.jpeg', alt: 'Equipe no HackBrasil 2026: Arthur Augusto, Vinicius Trindade, Arthur Setragni e Guilherme Guerra' },
+								],
+							},
 							{
 								title: '3º lugar no FIRST CTF Replay',
 								detail: 'DCC Cyber Security Day — UFMG — 2026',
@@ -678,7 +689,7 @@ export const content: Record<Locale, PageContent> = {
 					{
 						title: 'Bora',
 						description:
-							'AI planner for people who know what they need to do but get stuck when it is time to start. Built by a team of four at Hack Brasil 2026, in the Health and well-being track. The user describes a goal in free text, the AI suggests the steps, and a deterministic scheduling engine fits each step into the free time slots, with a daily focus limit and automatic replanning after each check-in. When it is time to start, an activation ramp offers short steps, from a warm-up to real focus. Monorepo with a hexagonal architecture, a NestJS API, a Next.js web app and a Flutter app for Android and iOS.',
+							'Organization and productivity solution, with an AI that helps plan tasks and get back to focus in moments of distraction, for people who know what they need to do but get stuck when it is time to start. Built by a team of four at Hack Brasil 2026, in the Health and well-being track. The user describes a goal in free text, the AI suggests the steps, and a deterministic scheduling engine fits each step into the free time slots, with a daily focus limit and automatic replanning after each check-in. When it is time to start, an activation ramp offers short steps, from a warm-up to real focus. Monorepo with a hexagonal architecture, a NestJS API, a Next.js web app and a Flutter app for Android and iOS.',
 						tags: ['NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'Next.js', 'Flutter', 'LLM', 'Turborepo'],
 						links: [{ label: 'GitHub', href: 'https://github.com/hackbrasil-2026-bora/OiTenta' }],
 					},
@@ -846,6 +857,17 @@ export const content: Record<Locale, PageContent> = {
 					{
 						title: 'Competitions',
 						items: [
+							{
+								title: 'HackBrasil 2026 finalist',
+								detail: 'National hackathon — FMUSP, São Paulo — 2026',
+								fullText:
+									'I was a finalist at HackBrasil 2026, a national hackathon in two phases: one month online, open to all of Brazil, and an in-person final on December 12, 2026 at the University of São Paulo Medical School (FMUSP), in São Paulo. The edition had 2,019 registrants from all 26 states and the Federal District, more than 800 teams, seven impact tracks and more than R$ 2 million in prizes, and 66 teams reached the final. The event was presented by Firecrawl and Cognition. With Arthur Augusto, Arthur Setragni and Guilherme Guerra, I built Bora, a solution to improve organization and productivity, with an AI that helps plan tasks and get back to focus in moments of distraction, in the Health and well-being track. Our team placed 11th.',
+								images: [
+									{ src: 'Conquistas/hackbrasil_final.jpeg', alt: 'Hacker badge at the HackBrasil 2026 Grand Final, at FMUSP' },
+									{ src: 'Conquistas/hackbrasil_codando.jpeg', alt: 'Vinicius Trindade coding during HackBrasil 2026' },
+									{ src: 'Conquistas/hackbrasil_equipe.jpeg', alt: 'Team at HackBrasil 2026: Arthur Augusto, Vinicius Trindade, Arthur Setragni and Guilherme Guerra' },
+								],
+							},
 							{
 								title: '3rd place at the FIRST CTF Replay',
 								detail: 'DCC Cyber Security Day — UFMG — 2026',
@@ -1058,7 +1080,7 @@ export const content: Record<Locale, PageContent> = {
 					{
 						title: 'Bora',
 						description:
-							'Planificateur avec IA pour les personnes qui savent ce qu’elles doivent faire, mais bloquent au moment de commencer. Développé en équipe de quatre personnes au Hack Brasil 2026, dans le parcours Santé et bien-être. L’utilisateur décrit son objectif en texte libre, l’IA propose les étapes et un moteur de planification déterministe place chaque étape dans les créneaux libres, avec une limite quotidienne de concentration et une replanification automatique à chaque bilan. Au moment de commencer, une rampe d’activation propose de courtes marches, de l’échauffement à la vraie concentration. Monorepo en architecture hexagonale avec une API NestJS, une application web Next.js et une application Flutter pour Android et iOS.',
+							'Solution d’organisation et de productivité, avec une IA qui aide à planifier les tâches et à retrouver la concentration dans les moments de distraction, pour les personnes qui savent ce qu’elles doivent faire, mais bloquent au moment de commencer. Développé en équipe de quatre personnes au Hack Brasil 2026, dans le parcours Santé et bien-être. L’utilisateur décrit son objectif en texte libre, l’IA propose les étapes et un moteur de planification déterministe place chaque étape dans les créneaux libres, avec une limite quotidienne de concentration et une replanification automatique à chaque bilan. Au moment de commencer, une rampe d’activation propose de courtes marches, de l’échauffement à la vraie concentration. Monorepo en architecture hexagonale avec une API NestJS, une application web Next.js et une application Flutter pour Android et iOS.',
 						tags: ['NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'Next.js', 'Flutter', 'LLM', 'Turborepo'],
 						links: [{ label: 'GitHub', href: 'https://github.com/hackbrasil-2026-bora/OiTenta' }],
 					},
@@ -1226,6 +1248,17 @@ export const content: Record<Locale, PageContent> = {
 					{
 						title: 'Compétitions',
 						items: [
+							{
+								title: 'Finaliste du HackBrasil 2026',
+								detail: 'Hackathon national — FMUSP, São Paulo — 2026',
+								fullText:
+									'J’ai été finaliste du HackBrasil 2026, un hackathon national en deux phases : un mois en ligne, ouvert à tout le Brésil, et une finale en présentiel le 12 décembre 2026 à la Faculté de médecine de l’Université de São Paulo (FMUSP), à São Paulo. L’édition a réuni 2 019 inscrits des 26 États et du District fédéral, plus de 800 équipes, sept parcours d’impact et plus de 2 millions de reais de prix, et 66 équipes ont atteint la finale. L’événement était présenté par Firecrawl et Cognition. Avec Arthur Augusto, Arthur Setragni et Guilherme Guerra, j’ai développé Bora, une solution pour améliorer l’organisation et la productivité, avec une IA qui aide à planifier les tâches et à retrouver la concentration dans les moments de distraction, dans le parcours Santé et bien-être. Notre équipe a terminé 11e.',
+								images: [
+									{ src: 'Conquistas/hackbrasil_final.jpeg', alt: 'Badge de hacker à la Grande Finale du HackBrasil 2026, à la FMUSP' },
+									{ src: 'Conquistas/hackbrasil_codando.jpeg', alt: 'Vinicius Trindade en train de programmer pendant le HackBrasil 2026' },
+									{ src: 'Conquistas/hackbrasil_equipe.jpeg', alt: 'Équipe au HackBrasil 2026 : Arthur Augusto, Vinicius Trindade, Arthur Setragni et Guilherme Guerra' },
+								],
+							},
 							{
 								title: '3e place au FIRST CTF Replay',
 								detail: 'DCC Cyber Security Day — UFMG — 2026',

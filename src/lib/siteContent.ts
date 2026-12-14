@@ -1,10 +1,16 @@
 export type Locale = 'pt' | 'en' | 'fr';
 
+/** Color set of a project card; each one is defined in global.css as .project-theme-<name>. */
+export type ProjectTheme = 'bora' | 'caixinha' | 'bellezza' | 'imobiliaria' | 'site';
+
 export type Project = {
 	title: string;
 	description: string;
 	tags: string[];
 	links?: Array<{ label: string; href: string }>;
+	/** Banner at the top of the card; `src` is relative to src/assets/images/. */
+	image?: { src: string; alt: string };
+	theme?: ProjectTheme;
 };
 
 export type TimelineItem = {
@@ -290,19 +296,23 @@ export const content: Record<Locale, PageContent> = {
 				items: [
 					{
 						title: 'Bora',
+						theme: 'bora',
+						image: { src: 'Projetos/bora.png', alt: 'Logo do Bora com o mascote Broto' },
 						description:
 							'Solução de organização e produtividade, com uma IA que ajuda a planejar as tarefas e a retomar o foco nos momentos de distração, para quem sabe o que precisa fazer, mas trava na hora de começar. Desenvolvido em equipe de quatro pessoas no Hack Brasil 2026, na trilha Saúde e bem-estar. A pessoa descreve o objetivo em texto livre, a IA sugere as etapas e um motor de agendamento determinístico encaixa cada etapa nos horários livres, com limite diário de foco e replanejamento automático a cada registro. Na hora de começar, uma rampa de ativação propõe degraus curtos, do aquecimento ao foco. Monorepo em arquitetura hexagonal com API NestJS, web em Next.js e app Flutter para Android e iOS.',
 						tags: ['NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'Next.js', 'Flutter', 'LLM', 'Turborepo'],
-						links: [{ label: 'GitHub', href: 'https://github.com/hackbrasil-2026-bora/OiTenta' }],
 					},
 					{
 						title: 'Caixinha',
+						theme: 'caixinha',
 						description:
-							'Aplicativo para divisão de despesas em grupo, desenvolvido em dupla. Em desenvolvimento; link ainda não disponível. Arquitetura por componentes: Front-Caixinha (SPA React/Vite, UI/UX e consumo de API), Api-Caixinha (NestJS + TypeScript, Prisma + PostgreSQL, autenticação/autorização e regras de negócio) e Mobile-Caixinha (React Native, UI e consumo da mesma API). Login via Google.',
-						tags: ['React', 'Vite', 'React Native', 'NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'OAuth', 'GitHub Actions'],
+							'Aplicativo para divisão de despesas em grupo, desenvolvido em dupla. Em desenvolvimento; link ainda não disponível. Arquitetura por componentes: Front-Caixinha (SPA React/Vite, UI/UX e consumo de API), Api-Caixinha (NestJS + TypeScript, Prisma + PostgreSQL, autenticação/autorização e regras de negócio) e Mobile-Caixinha (Flutter, UI e consumo da mesma API). Login via Google.',
+						tags: ['React', 'Vite', 'Flutter', 'NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'OAuth', 'GitHub Actions'],
 					},
 					{
 						title: 'Bellezza',
+						theme: 'bellezza',
+						image: { src: 'Projetos/bellezza.png', alt: 'Logo da Bellezza' },
 						description:
 							'Sistema de estoque e vendas para a Bellezza Semi Joias, negócio de semijoias da minha mãe. Cada peça comprada recebe um código sequencial com etiqueta QR, e cada venda é registrada lendo ou digitando os códigos. A dona empresta peças a revendedoras, que entram por convite e marcam as próprias vendas, e o acerto calcula a comissão e o saldo a receber. Inclui catálogo público por link, com pedido enviado pelo WhatsApp. PWA que instala no celular, funciona offline e sincroniza com o Firebase.',
 						tags: ['Preact', 'Vite', 'PWA', 'Firebase', 'Firestore', 'QR Code', 'GitHub Pages'],
@@ -313,10 +323,15 @@ export const content: Record<Locale, PageContent> = {
 					},
 					{
 						title: 'Site imobiliário',
+						theme: 'imobiliaria',
+						image: { src: 'Projetos/imobiliaria.png', alt: 'Rosa dos ventos da logo de Walter Abel Negócios Imobiliários' },
 						description:
 							'Site para o meu pai, corretor de imóveis. O visitante filtra os imóveis por preço, região, tipo e características, abre cada anúncio com a galeria de fotos e fala com o corretor pelo WhatsApp com uma mensagem pronta. Um painel administrativo privado permite criar, editar, destacar, marcar como vendido e apagar anúncios. Feito em HTML, CSS e JavaScript puros, sem etapa de build, com dados no Firestore, login pelo Firebase Auth e fotos no Cloudinary.',
 						tags: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Firestore', 'Cloudinary', 'GitHub Pages'],
-						links: [{ label: 'GitHub', href: 'https://github.com/Viniciustda/Imobiliaria' }],
+						links: [
+							{ label: 'Site', href: 'https://viniciustda.github.io/Imobiliaria/' },
+							{ label: 'GitHub', href: 'https://github.com/Viniciustda/Imobiliaria' },
+						],
 					},
 					{
 						title: 'Animae',
@@ -326,6 +341,8 @@ export const content: Record<Locale, PageContent> = {
 					},
 					{
 						title: 'Página pessoal (este site)',
+						theme: 'site',
+						image: { src: 'Projetos/site.png', alt: 'Logo de Vinicius Trindade' },
 						description:
 							'Portfólio estático com Astro + Tailwind, pensado para ser rápido, acessível e fácil de manter (GitHub Pages).',
 						tags: ['Astro', 'Tailwind', 'GitHub Pages', 'GitHub Actions'],
@@ -688,19 +705,23 @@ export const content: Record<Locale, PageContent> = {
 				items: [
 					{
 						title: 'Bora',
+						theme: 'bora',
+						image: { src: 'Projetos/bora.png', alt: 'Bora logo with the Broto mascot' },
 						description:
 							'Organization and productivity solution, with an AI that helps plan tasks and get back to focus in moments of distraction, for people who know what they need to do but get stuck when it is time to start. Built by a team of four at Hack Brasil 2026, in the Health and well-being track. The user describes a goal in free text, the AI suggests the steps, and a deterministic scheduling engine fits each step into the free time slots, with a daily focus limit and automatic replanning after each check-in. When it is time to start, an activation ramp offers short steps, from a warm-up to real focus. Monorepo with a hexagonal architecture, a NestJS API, a Next.js web app and a Flutter app for Android and iOS.',
 						tags: ['NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'Next.js', 'Flutter', 'LLM', 'Turborepo'],
-						links: [{ label: 'GitHub', href: 'https://github.com/hackbrasil-2026-bora/OiTenta' }],
 					},
 					{
 						title: 'Caixinha',
+						theme: 'caixinha',
 						description:
-							'Group expense-splitting app developed with a partner. In progress; link not available yet. Component-based setup: Front-Caixinha (React/Vite SPA, UI/UX and API consumption), Api-Caixinha (NestJS + TypeScript, Prisma + PostgreSQL, authentication/authorization and business rules), and Mobile-Caixinha (React Native, mobile UI and consumption of the same API). Google login.',
-						tags: ['React', 'Vite', 'React Native', 'NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'OAuth', 'GitHub Actions'],
+							'Group expense-splitting app developed with a partner. In progress; link not available yet. Component-based setup: Front-Caixinha (React/Vite SPA, UI/UX and API consumption), Api-Caixinha (NestJS + TypeScript, Prisma + PostgreSQL, authentication/authorization and business rules), and Mobile-Caixinha (Flutter, mobile UI and consumption of the same API). Google login.',
+						tags: ['React', 'Vite', 'Flutter', 'NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'OAuth', 'GitHub Actions'],
 					},
 					{
 						title: 'Bellezza',
+						theme: 'bellezza',
+						image: { src: 'Projetos/bellezza.png', alt: 'Bellezza logo' },
 						description:
 							'Stock and sales system for Bellezza Semi Joias, my mother’s semi-jewelry business. Each purchased piece gets a sequential code with a QR sticker, and each sale is registered by scanning or typing the codes. The owner lends pieces to resellers, who join by invite and mark their own sales, and the settlement works out the commission and the balance due. Includes a public catalog shared by link, with orders sent on WhatsApp. PWA that installs on the phone, works offline and syncs with Firebase.',
 						tags: ['Preact', 'Vite', 'PWA', 'Firebase', 'Firestore', 'QR Code', 'GitHub Pages'],
@@ -711,10 +732,15 @@ export const content: Record<Locale, PageContent> = {
 					},
 					{
 						title: 'Real estate website',
+						theme: 'imobiliaria',
+						image: { src: 'Projetos/imobiliaria.png', alt: 'Compass rose of the Walter Abel Negócios Imobiliários logo' },
 						description:
 							'Website for my father, a real estate broker. Visitors filter the listings by price, region, type and features, open each listing with its photo gallery and contact the broker on WhatsApp with a ready message. A private admin panel lets the broker create, edit, highlight, mark as sold and delete listings. Built with plain HTML, CSS and JavaScript, with no build step, with data in Firestore, sign-in through Firebase Auth and photos on Cloudinary.',
 						tags: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Firestore', 'Cloudinary', 'GitHub Pages'],
-						links: [{ label: 'GitHub', href: 'https://github.com/Viniciustda/Imobiliaria' }],
+						links: [
+							{ label: 'Site', href: 'https://viniciustda.github.io/Imobiliaria/' },
+							{ label: 'GitHub', href: 'https://github.com/Viniciustda/Imobiliaria' },
+						],
 					},
 					{
 						title: 'Animae',
@@ -724,6 +750,8 @@ export const content: Record<Locale, PageContent> = {
 					},
 					{
 						title: 'Personal website (this site)',
+						theme: 'site',
+						image: { src: 'Projetos/site.png', alt: 'Vinicius Trindade logo' },
 						description:
 							'Static portfolio built with Astro + Tailwind, designed to be fast, accessible, and easy to maintain (GitHub Pages).',
 						tags: ['Astro', 'Tailwind', 'GitHub Pages', 'GitHub Actions'],
@@ -1079,19 +1107,23 @@ export const content: Record<Locale, PageContent> = {
 				items: [
 					{
 						title: 'Bora',
+						theme: 'bora',
+						image: { src: 'Projetos/bora.png', alt: 'Logo de Bora avec la mascotte Broto' },
 						description:
 							'Solution d’organisation et de productivité, avec une IA qui aide à planifier les tâches et à retrouver la concentration dans les moments de distraction, pour les personnes qui savent ce qu’elles doivent faire, mais bloquent au moment de commencer. Développé en équipe de quatre personnes au Hack Brasil 2026, dans le parcours Santé et bien-être. L’utilisateur décrit son objectif en texte libre, l’IA propose les étapes et un moteur de planification déterministe place chaque étape dans les créneaux libres, avec une limite quotidienne de concentration et une replanification automatique à chaque bilan. Au moment de commencer, une rampe d’activation propose de courtes marches, de l’échauffement à la vraie concentration. Monorepo en architecture hexagonale avec une API NestJS, une application web Next.js et une application Flutter pour Android et iOS.',
 						tags: ['NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'Next.js', 'Flutter', 'LLM', 'Turborepo'],
-						links: [{ label: 'GitHub', href: 'https://github.com/hackbrasil-2026-bora/OiTenta' }],
 					},
 					{
 						title: 'Caixinha',
+						theme: 'caixinha',
 						description:
-							'Application de partage des dépenses de groupe, développée en binôme. En cours de développement ; lien pas encore disponible. Architecture par composants : Front-Caixinha (SPA React/Vite, UI/UX et consommation de l’API), Api-Caixinha (NestJS + TypeScript, Prisma + PostgreSQL, authentification/autorisation et règles métier) et Mobile-Caixinha (React Native, interface mobile et consommation de la même API). Connexion avec Google.',
-						tags: ['React', 'Vite', 'React Native', 'NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'OAuth', 'GitHub Actions'],
+							'Application de partage des dépenses de groupe, développée en binôme. En cours de développement ; lien pas encore disponible. Architecture par composants : Front-Caixinha (SPA React/Vite, UI/UX et consommation de l’API), Api-Caixinha (NestJS + TypeScript, Prisma + PostgreSQL, authentification/autorisation et règles métier) et Mobile-Caixinha (Flutter, interface mobile et consommation de la même API). Connexion avec Google.',
+						tags: ['React', 'Vite', 'Flutter', 'NestJS', 'TypeScript', 'Prisma', 'PostgreSQL', 'OAuth', 'GitHub Actions'],
 					},
 					{
 						title: 'Bellezza',
+						theme: 'bellezza',
+						image: { src: 'Projetos/bellezza.png', alt: 'Logo de Bellezza' },
 						description:
 							'Système de stock et de ventes pour Bellezza Semi Joias, l’entreprise de bijoux plaqués de ma mère. Chaque pièce achetée reçoit un code séquentiel avec une étiquette QR, et chaque vente est enregistrée en lisant ou en tapant les codes. La propriétaire prête des pièces à des revendeuses, qui rejoignent l’application sur invitation et marquent leurs propres ventes, et le règlement calcule la commission et le solde à recevoir. Comprend un catalogue public partagé par lien, avec la commande envoyée sur WhatsApp. PWA qui s’installe sur le téléphone, fonctionne hors ligne et se synchronise avec Firebase.',
 						tags: ['Preact', 'Vite', 'PWA', 'Firebase', 'Firestore', 'QR Code', 'GitHub Pages'],
@@ -1102,10 +1134,15 @@ export const content: Record<Locale, PageContent> = {
 					},
 					{
 						title: 'Site immobilier',
+						theme: 'imobiliaria',
+						image: { src: 'Projetos/imobiliaria.png', alt: 'Rose des vents du logo de Walter Abel Negócios Imobiliários' },
 						description:
 							'Site pour mon père, agent immobilier. Le visiteur filtre les biens par prix, région, type et caractéristiques, ouvre chaque annonce avec sa galerie de photos et contacte l’agent sur WhatsApp avec un message prêt. Un panneau d’administration privé permet de créer, modifier, mettre en avant, marquer comme vendue et supprimer les annonces. Réalisé en HTML, CSS et JavaScript purs, sans étape de build, avec les données dans Firestore, la connexion par Firebase Auth et les photos sur Cloudinary.',
 						tags: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Firestore', 'Cloudinary', 'GitHub Pages'],
-						links: [{ label: 'GitHub', href: 'https://github.com/Viniciustda/Imobiliaria' }],
+						links: [
+							{ label: 'Site', href: 'https://viniciustda.github.io/Imobiliaria/' },
+							{ label: 'GitHub', href: 'https://github.com/Viniciustda/Imobiliaria' },
+						],
 					},
 					{
 						title: 'Animae',
@@ -1115,6 +1152,8 @@ export const content: Record<Locale, PageContent> = {
 					},
 					{
 						title: 'Site personnel (ce site)',
+						theme: 'site',
+						image: { src: 'Projetos/site.png', alt: 'Logo de Vinicius Trindade' },
 						description:
 							'Portfolio statique réalisé avec Astro + Tailwind, conçu pour être rapide, accessible et facile à maintenir (GitHub Pages).',
 						tags: ['Astro', 'Tailwind', 'GitHub Pages', 'GitHub Actions'],

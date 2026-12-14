@@ -319,6 +319,158 @@ body {
 		0 12px 32px -6px rgba(99, 102, 241, 0.25),
 		0 4px 12px -2px rgba(0, 0, 0, 0.4);
 }
+/* ── PROJECT THEMES ─────────────────────────────────── */
+
+/*
+ * A card with .project-themed and .project-theme-<name> takes the colors of its own project. Each
+ * theme sets the variables below for the light and the dark site theme. Other cards keep the site colors.
+ */
+.project-themed {
+	background-color: var(--project-bg);
+	border-color: var(--project-border);
+}
+.project-themed .project-bar {
+	background: var(--project-bar);
+}
+.project-themed .project-title {
+	color: var(--project-title);
+}
+.project-themed .project-text {
+	color: var(--project-text);
+}
+.project-themed .project-tag {
+	background-color: var(--project-tag-bg);
+	color: var(--project-tag-text);
+}
+.project-themed .project-links {
+	border-color: var(--project-border);
+}
+.project-themed .project-link {
+	color: var(--project-link);
+}
+.project-banner {
+	background-color: var(--project-banner-bg, #f4f4f5);
+}
+.dark .project-banner {
+	background-color: var(--project-banner-bg, #27272a);
+}
+
+/* Bora: colors of the app design system, banner as in the pitch slides */
+.project-theme-bora {
+	--project-bg: #f6faf8;
+	--project-border: #d5e6df;
+	--project-bar: #10b981;
+	--project-title: #0e1f1a;
+	--project-text: #4a5d57;
+	--project-tag-bg: #d1fae5;
+	--project-tag-text: #065f46;
+	--project-link: #047857;
+	--project-banner-bg: #0b1512;
+	--accent-border: #10b981;
+	--accent-ring: rgb(16 185 129 / 0.18);
+}
+.dark .project-theme-bora {
+	--project-bg: #12201c;
+	--project-border: #24413a;
+	--project-bar: #34d399;
+	--project-title: #e6f2ee;
+	--project-text: #9fb8b0;
+	--project-tag-bg: #123a2e;
+	--project-tag-text: #34d399;
+	--project-link: #34d399;
+	--accent-border: #34d399;
+	--accent-ring: rgb(52 211 153 / 0.22);
+}
+
+/* Caixinha: colors of the app theme */
+.project-theme-caixinha {
+	--project-bg: #ffffff;
+	--project-border: #dde0ec;
+	--project-bar: #00c48c;
+	--project-title: #0f1117;
+	--project-text: #4b5068;
+	--project-tag-bg: #eff0f5;
+	--project-tag-text: #007a57;
+	--project-link: #007a57;
+	--accent-border: #00c48c;
+	--accent-ring: rgb(0 196 140 / 0.18);
+}
+.dark .project-theme-caixinha {
+	--project-bg: #1a1d27;
+	--project-border: #2e3347;
+	--project-bar: #2dd4bf;
+	--project-title: #f1f1f3;
+	--project-text: #9699a8;
+	--project-tag-bg: #252836;
+	--project-tag-text: #5eead4;
+	--project-link: #2dd4bf;
+	--accent-border: #2dd4bf;
+	--accent-ring: rgb(45 212 191 / 0.22);
+}
+
+/* Bellezza: black and gold of the brand */
+.project-theme-bellezza {
+	--project-bg: #ffffff;
+	--project-border: #e4e4e2;
+	--project-bar: #c2a061;
+	--project-title: #111111;
+	--project-text: #5c5c5c;
+	--project-tag-bg: #f6f0e3;
+	--project-tag-text: #7e6129;
+	--project-link: #7e6129;
+	--project-banner-bg: #0b0b0b;
+	--accent-border: #c2a061;
+	--accent-ring: rgb(194 160 97 / 0.2);
+}
+.dark .project-theme-bellezza {
+	--project-bg: #0b0b0b;
+	--project-border: #2b2b29;
+	--project-bar: #dcc08a;
+	--project-title: #f5f5f3;
+	--project-text: #b4b4b0;
+	--project-tag-bg: #1f1b13;
+	--project-tag-text: #dcc08a;
+	--project-link: #dcc08a;
+	--accent-border: #dcc08a;
+	--accent-ring: rgb(220 192 138 / 0.22);
+}
+
+/* Real estate site: teal and gold of the brand */
+.project-theme-imobiliaria {
+	--project-bg: #faf9f5;
+	--project-border: #e8e3d5;
+	--project-bar: #d4af37;
+	--project-title: #173d40;
+	--project-text: #546964;
+	--project-tag-bg: #f1ece0;
+	--project-tag-text: #064e59;
+	--project-link: #064e59;
+	--project-banner-bg: #faf9f5;
+	--accent-border: #d4af37;
+	--accent-ring: rgb(212 175 55 / 0.2);
+}
+.dark .project-theme-imobiliaria {
+	--project-bg: #0c2a2f;
+	--project-border: #1d4a51;
+	--project-bar: #d4af37;
+	--project-title: #f1ece0;
+	--project-text: #b3c4c0;
+	--project-tag-bg: #123c43;
+	--project-tag-text: #e4cd7c;
+	--project-link: #e4cd7c;
+	--accent-border: #d4af37;
+	--accent-ring: rgb(228 205 124 / 0.22);
+}
+
+/* This site: site colors, logo drawn in black lines on light and in white lines on dark */
+.project-theme-site .project-banner img {
+	object-fit: contain;
+	padding: 1rem;
+}
+.dark .project-theme-site .project-banner img {
+	filter: invert(1);
+}
+
 /* every card already fits: nothing to play, so no "current" card and no controls */
 .projects-section.is-static .project-card.is-active:not(:hover) {
 	transform: none;

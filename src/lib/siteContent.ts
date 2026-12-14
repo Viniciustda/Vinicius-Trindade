@@ -329,7 +329,7 @@ export const content: Record<Locale, PageContent> = {
 							'Site para o meu pai, corretor de imóveis. O visitante filtra os imóveis por preço, região, tipo e características, abre cada anúncio com a galeria de fotos e fala com o corretor pelo WhatsApp com uma mensagem pronta. Um painel administrativo privado permite criar, editar, destacar, marcar como vendido e apagar anúncios. Feito em HTML, CSS e JavaScript puros, sem etapa de build, com dados no Firestore, login pelo Firebase Auth e fotos no Cloudinary.',
 						tags: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Firestore', 'Cloudinary', 'GitHub Pages'],
 						links: [
-							{ label: 'Site', href: 'https://viniciustda.github.io/Imobiliaria/' },
+							{ label: 'Site', href: 'https://walterabel.com.br/' },
 							{ label: 'GitHub', href: 'https://github.com/Viniciustda/Imobiliaria' },
 						],
 					},
@@ -738,7 +738,7 @@ export const content: Record<Locale, PageContent> = {
 							'Website for my father, a real estate broker. Visitors filter the listings by price, region, type and features, open each listing with its photo gallery and contact the broker on WhatsApp with a ready message. A private admin panel lets the broker create, edit, highlight, mark as sold and delete listings. Built with plain HTML, CSS and JavaScript, with no build step, with data in Firestore, sign-in through Firebase Auth and photos on Cloudinary.',
 						tags: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Firestore', 'Cloudinary', 'GitHub Pages'],
 						links: [
-							{ label: 'Site', href: 'https://viniciustda.github.io/Imobiliaria/' },
+							{ label: 'Site', href: 'https://walterabel.com.br/' },
 							{ label: 'GitHub', href: 'https://github.com/Viniciustda/Imobiliaria' },
 						],
 					},
@@ -1140,7 +1140,7 @@ export const content: Record<Locale, PageContent> = {
 							'Site pour mon père, agent immobilier. Le visiteur filtre les biens par prix, région, type et caractéristiques, ouvre chaque annonce avec sa galerie de photos et contacte l’agent sur WhatsApp avec un message prêt. Un panneau d’administration privé permet de créer, modifier, mettre en avant, marquer comme vendue et supprimer les annonces. Réalisé en HTML, CSS et JavaScript purs, sans étape de build, avec les données dans Firestore, la connexion par Firebase Auth et les photos sur Cloudinary.',
 						tags: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Firestore', 'Cloudinary', 'GitHub Pages'],
 						links: [
-							{ label: 'Site', href: 'https://viniciustda.github.io/Imobiliaria/' },
+							{ label: 'Site', href: 'https://walterabel.com.br/' },
 							{ label: 'GitHub', href: 'https://github.com/Viniciustda/Imobiliaria' },
 						],
 					},
